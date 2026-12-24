@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Vault Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a></nav>
+<h1>Privacy Policy</h1>
+<p class="muted">Vault Assistant · last updated 24 December 2026</p>
+
+<h2>1. Who we are</h2>
+<p>Vault Assistant is a personal, self-hosted tool written and operated by Mehdi Mehaya for his own use.
+It runs only on computers that he owns. It is not offered to the public and has no other users.</p>
+
+<h2>2. What Google user data the app accesses</h2>
+<p>When the owner signs in with Google, the app asks for two Google Calendar permissions and nothing else:</p>
+<ul>
+  <li><strong>Calendars created by the app</strong> (<code>https://www.googleapis.com/auth/calendar.app.created</code>):
+      to create one calendar named “Vault — MyIdeas” and to add, update and remove the events in that calendar only.</li>
+  <li><strong>Read-only access to calendars</strong> (<code>https://www.googleapis.com/auth/calendar.readonly</code>):
+      to read the titles and times of the current day's events so they can be listed in the owner's daily note.</li>
+</ul>
+<p>The app does not access Gmail, Google Drive, contacts or any other Google service through this sign-in.</p>
+
+<h2>3. How the data is used</h2>
+<ul>
+  <li>Deadlines and tasks that the owner wrote in his own notes are sent to the app-created calendar so that Google Calendar can remind him.</li>
+  <li>Today's event titles and times are written into a Markdown note in the owner's own notes folder.</li>
+</ul>
+<p>The data is used only to provide these features to the owner. It is not used for advertising, profiling,
+analytics, or to train artificial-intelligence or machine-learning models, and it is never sold.</p>
+
+<h2>4. Where the data is stored</h2>
+<ul>
+  <li>All processing runs on the owner's own computer. There is no server run by the app or by any third party.</li>
+  <li>The Google sign-in token is stored in a file readable only by the owner's account on that computer
+      (<code>~/.config/vault_assistant/</code>, permissions 600).</li>
+  <li>Calendar information shown in the daily note stays in the owner's private notes, which are synchronised only
+      between the owner's own devices.</li>
+</ul>
+
+<h2>5. Sharing</h2>
+<p>Google user data is not shared with, transferred to, or disclosed to anyone. No human other than the owner can
+read it.</p>
+
+<h2>6. Retention and deletion</h2>
+<ul>
+  <li>The daily note is replaced every morning; earlier calendar information is not kept by the app.</li>
+  <li>Events in the app-created calendar are removed automatically when the matching task or deadline is removed
+      from the notes. The whole calendar can be deleted at any time from Google Calendar.</li>
+  <li>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+      Deleting the token file on the computer also stops all access.</li>
+</ul>
+
+<h2>7. Google API Services User Data Policy</h2>
+<p>Vault Assistant's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>8. Security</h2>
+<p>Connections to Google use HTTPS. The token is kept on an access-restricted file of a single personal computer,
+and the app requests the smallest Calendar permissions that its features need.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy: <a href="mailto:mehaya.mehdi@gmail.com">mehaya.mehdi@gmail.com</a></p>
+
+<footer class="muted">Vault Assistant · <a href="index.html">Home</a></footer>
+</main></body>
+</html>
